@@ -1,7 +1,7 @@
 import os
 from dotenv import load_dotenv
 
-load_dotenv()
+load_dotenv(override=True)
 
 BASE_URL = os.getenv("BASE_URL", "https://www.saucedemo.com")
 USERNAME = os.getenv("USERNAME", "standard_user")
